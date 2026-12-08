@@ -1,0 +1,7 @@
+services:
+  - type: worker
+    name: crashloop-worker-test
+    runtime: node
+    plan: starter
+    buildCommand: "true"
+    startCommand: node worker.js
